@@ -118,4 +118,17 @@ public abstract class ListaGenerica<T> {
 	 * **/
 	//public abstract void limpiar();
 
+	/**
+	 * 2.4) d) Agrega todos los elementos del arreglo en la lista genérica actual
+	 * Retorna true si todos pudieron ser agregados.
+	 */
+
+	public boolean agregar(T[] arreglo){
+		for(int i= 0; i < arreglo.length; i++){
+			if(!this.agregarFinal(arreglo[i])){
+				return false;
+			}
+		}
+		return true;
+	}
 }
