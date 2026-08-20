@@ -1,3 +1,5 @@
+# Algoritmos y Estructuras de Datos
+
 Resolución de Trabajo Práctico N°1
 
 Ejercicio 1.4
@@ -68,4 +70,26 @@ que la posición lógia 1 del usuario sea datos[1], o cualquier otra convención
 En resumen: el arreglo en Java siempre arranca en 0, pero la forma de usarlo
 dentro de la lista es una decisión de diseño de la implementación. 
 
-# AyED
+-----------------------------------------------------------------------------
+2.1) Si, se pueden resolver los ejercicios anteriores con ListaGenerica.
+La única diferencia es que ListaDeEnteros trabaja exclusivamente con Integer,
+mientras que ListaGenerica<T> permite cualquier tipo.
+----------------------------------------------------------------------------
+2.4)
+a) Las implementaciones son practicamente idénticas. La única diferencia es el tipo de dato:
+ListaDeEnterosEnlazada usa Integer y NodoEntero, mientras que ListaEnlazadaGenérica usa T
+y NodoGenerico<T>. La lógica interna es la misma. La genérica agrega reemplazarEn, clonar, toString.
+
+b) Nodo genérico definición: 
+public class NodoGenerico<T> {
+    private T dato;
+    private NodoGenerico<T> siguiente;,
+}
+
+Creación de instancia: 
+NodoGenérico<Estudiante> nodo = new NodoGenerixo<Estudiante>();
+
+c) elemento() devuelve un objeto de tipo T (el tipo con el que se parametrizó la lista).
+Si la lista es de Estudiantes, devuelve un Estudiante. 
+
+d) Implementación del método agregar(T[]) en la clase.

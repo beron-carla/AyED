@@ -1,4 +1,4 @@
-package ListasGenericas.tp01.ejercicio2.estructuras.ejercicios;
+package ListasGenericas.tp01.ejercicio2.estructuras.ejercicio2;
 
 public class Estudiante {
     private String apellido;

@@ -1,4 +1,4 @@
-package ListasDeEnteros.tp01.ejercicio1.estructuras.ejercicios;
+package ListasDeEnteros.tp01.ejercicio1.estructuras.ejercicio1;
 
 import ListasDeEnteros.tp01.ejercicio1.estructuras.ListaDeEnterosConArreglos;
 

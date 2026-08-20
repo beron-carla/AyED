@@ -1,9 +1,6 @@
-package ListasGenericas.tp01.ejercicio2.estructuras.ejercicios;
+package ListasGenericas.tp01.ejercicio2.estructuras.ejercicio2;
 
 import ListasGenericas.tp01.ejercicio2.estructuras.ListaEnlazadaGenerica;
-
-import java.util.ArrayList;
-import java.util.Map;
 
 public class TestListaEnlazadaGenerica {
     public static void main(String[] args) {
