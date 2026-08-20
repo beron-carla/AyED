@@ -1,4 +1,4 @@
-package ListasGenericas.tp01.ejercicio2.estructuras.Ejercicio3;
+package ListasGenericas.tp01.ejercicio2.estructuras.ejercicio3;
 
 import ListasGenericas.tp01.ejercicio2.estructuras.ListaEnlazadaGenerica;
 import ListasGenericas.tp01.ejercicio2.estructuras.ListaGenerica;
