@@ -94,4 +94,4 @@ Si la lista es de Estudiantes, devuelve un Estudiante.
 
 d) Implementación del método agregar(T[]) en la clase.
 -------------------------------------------------------------------------------
-4.a) Se utiliza una Pila Genérica.
+4.a) Se utiliza una Pila Genérica. 

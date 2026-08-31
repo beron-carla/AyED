@@ -1,4 +1,4 @@
-package ListasGenericas.tp01.ejercicio2.estructuras.ejercicio3.ejercicio4;
+package tp01.ejercicio4;
 
 public class Main {
     public static void main(String[] args) {

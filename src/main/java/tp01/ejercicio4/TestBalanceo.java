@@ -1,6 +1,6 @@
-package ListasGenericas.tp01.ejercicio2.estructuras.ejercicio3.ejercicio4;
+package tp01.ejercicio4;
 
-import ListasGenericas.tp01.ejercicio2.estructuras.ejercicio3.PilaGenerica;
+import tp01.ejercicio3.PilaGenerica;
 
 public class TestBalanceo {
     public static boolean estaBalanceado(String s) {

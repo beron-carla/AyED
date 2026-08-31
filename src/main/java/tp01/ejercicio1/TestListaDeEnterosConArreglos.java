@@ -1,6 +1,6 @@
-package ListasDeEnteros.tp01.ejercicio1.estructuras.ejercicio1;
+package tp01.ejercicio1;
 
-import ListasDeEnteros.tp01.ejercicio1.estructuras.ListaDeEnterosConArreglos;
+import tp01.estructuraslistasdeenteros.ListaDeEnterosConArreglos;
 
 public class TestListaDeEnterosConArreglos {
     public static void main(String[] args) {
@@ -8,25 +8,20 @@ public class TestListaDeEnterosConArreglos {
         //EJERCICIO 1.2
         var listaDeEnterosConArreglos = new ListaDeEnterosConArreglos();
 
-        for (int i= 0; i < args.length ; i++ ){
+        for (int i = 0; i < args.length; i++) {
             listaDeEnterosConArreglos.agregarFinal(Integer.parseInt(args[i]));
         }
 
 
         listaDeEnterosConArreglos.comenzar();
 
-        while(!listaDeEnterosConArreglos.fin()){
+        while (!listaDeEnterosConArreglos.fin()) {
             System.out.println(listaDeEnterosConArreglos.proximo());
         }
 
         //Ejercicio 1.5 recursividad
         //Imprime los elementos de una lista en sentido inverso
         LecturaInversa.imprimirInverso(listaDeEnterosConArreglos);
-
-
-
-
-
 
 
     }

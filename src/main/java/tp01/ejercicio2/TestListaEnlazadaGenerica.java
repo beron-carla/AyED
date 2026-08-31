@@ -1,19 +1,19 @@
-package ListasGenericas.tp01.ejercicio2.estructuras.ejercicio2;
+package tp01.ejercicio2;
 
-import ListasGenericas.tp01.ejercicio2.estructuras.ListaEnlazadaGenerica;
+import tp01.estructuraslistasgenericas.ListaEnlazadaGenerica;
 
 public class TestListaEnlazadaGenerica {
     public static void main(String[] args) {
         //Ejercicio 2.3
-        var estudiante1= new Estudiante("Perez", "Maria", "ABC123");
+        var estudiante1 = new Estudiante("Perez", "Maria", "ABC123");
 
-        var estudiante2= new Estudiante("Suarez", "Jose", "ABC124");
+        var estudiante2 = new Estudiante("Suarez", "Jose", "ABC124");
 
-        var estudiante3= new Estudiante("Tevez", "Pedro", "ABC125");
+        var estudiante3 = new Estudiante("Tevez", "Pedro", "ABC125");
 
-        var estudiante4= new Estudiante("Galvez", "Marcela", "ABC126");
+        var estudiante4 = new Estudiante("Galvez", "Marcela", "ABC126");
 
-        Estudiante[]estudiantes = new Estudiante[4];
+        Estudiante[] estudiantes = new Estudiante[4];
         estudiantes[0] = estudiante1;
         estudiantes[1] = estudiante2;
         estudiantes[2] = estudiante3;
@@ -32,7 +32,7 @@ public class TestListaEnlazadaGenerica {
 //        listaEnlazadaGenerica.agregarFinal(estudiante4);
 
         listaEnlazadaGenerica.comenzar();
-        while(!listaEnlazadaGenerica.fin()){
+        while (!listaEnlazadaGenerica.fin()) {
             System.out.println(listaEnlazadaGenerica.proximo().tusDatos());
         }
 
